@@ -1,0 +1,28 @@
+.footer{background:#0d1b2a;color:#adb5bd;padding-top:var(--spacing-3xl)}
+.footer__grid{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:var(--spacing-2xl);
+  padding-bottom:var(--spacing-2xl);border-bottom:1px solid rgba(255,255,255,.1)}
+.footer__col-title{font-size:var(--font-size-base);font-weight:700;color:#fff;margin-bottom:var(--spacing-lg)}
+.footer__logo{display:flex;align-items:center;gap:var(--spacing-sm);text-decoration:none;margin-bottom:var(--spacing-md)}
+.footer__logo-img{height:40px;width:auto}
+.footer__logo-name{font-size:var(--font-size-xl);font-weight:800;color:var(--color-primary-light)}
+.footer__about{font-size:var(--font-size-sm);line-height:1.7;margin-bottom:var(--spacing-lg)}
+.footer__nav-list{display:flex;flex-direction:column;gap:var(--spacing-sm)}
+.footer__nav-list a{color:#adb5bd;font-size:var(--font-size-sm);text-decoration:none;transition:color var(--transition-fast)}
+.footer__nav-list a:hover{color:var(--color-primary-light)}
+.footer__contacts{display:flex;flex-direction:column;gap:var(--spacing-sm)}
+.footer__contact-item{display:flex;align-items:flex-start;gap:var(--spacing-sm);font-size:var(--font-size-sm)}
+.footer__contact-item__icon{flex-shrink:0}
+.footer__contact-item a{color:#adb5bd;text-decoration:none;transition:color var(--transition-fast)}
+.footer__contact-item a:hover{color:var(--color-primary-light)}
+.footer__messengers{display:flex;flex-direction:column;gap:var(--spacing-sm)}
+.footer__messenger-link{display:flex;align-items:center;gap:var(--spacing-sm);color:#adb5bd;
+  text-decoration:none;font-size:var(--font-size-sm);padding:6px 10px;
+  border-radius:var(--radius);transition:all var(--transition-fast)}
+.footer__messenger-link:hover{background:rgba(255,255,255,.05);color:#fff}
+.footer__pricelist-btn{margin-top:var(--spacing-sm)}
+.footer__bottom{padding:var(--spacing-lg) 0;display:flex;justify-content:space-between;
+  align-items:center;flex-wrap:wrap;gap:var(--spacing-md)}
+.footer__copyright{font-size:var(--font-size-xs);color:#6c757d}
+.footer__legal{display:flex;gap:var(--spacing-lg)}
+.footer__legal a{font-size:var(--font-size-xs);color:#6c757d;text-decoration:none}
+.footer__legal a:hover{color:var(--color-primary-light)}

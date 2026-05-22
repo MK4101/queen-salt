@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300"
+     width="400" height="300">
+  <rect width="400" height="300" fill="#e9ecef"/>
+  <text x="200" y="120" text-anchor="middle"
+        font-family="Arial,sans-serif" font-size="52" fill="#adb5bd">📦</text>
+  <text x="200" y="175" text-anchor="middle"
+        font-family="Arial,sans-serif" font-size="16" fill="#6c757d">
+    Фото отсутствует
+  </text>
+  <text x="200" y="200" text-anchor="middle"
+        font-family="Arial,sans-serif" font-size="12" fill="#adb5bd">
+    Замените изображение в папке assets/images/products/
+  </text>
+</svg>

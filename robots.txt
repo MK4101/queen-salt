@@ -1,0 +1,9 @@
+User-agent: *
+Allow: /
+Disallow: /data/
+Disallow: /assets/files/
+Sitemap: https://your-username.github.io/salt-shop/sitemap.xml
+User-agent: Googlebot
+Allow: /css/
+Allow: /js/
+Allow: /assets/images/

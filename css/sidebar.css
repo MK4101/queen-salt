@@ -1,0 +1,33 @@
+.sidebar{position:fixed;top:0;left:-100%;width:min(var(--sidebar-w),85vw);height:100vh;
+  background:#fff;box-shadow:var(--shadow-lg);z-index:1100;overflow-y:auto;
+  transition:left var(--transition);display:flex;flex-direction:column;-webkit-overflow-scrolling:touch}
+.sidebar.open{left:0}
+.sidebar__overlay{position:fixed;inset:0;background:rgba(0,0,0,.5);z-index:1050;
+  opacity:0;pointer-events:none;transition:opacity var(--transition)}
+.sidebar__overlay.visible{opacity:1;pointer-events:all}
+.sidebar__header{display:flex;align-items:center;justify-content:space-between;
+  padding:var(--spacing-lg);border-bottom:2px solid var(--color-gray-200);
+  background:var(--color-primary);color:#fff;position:sticky;top:0}
+.sidebar__title{font-size:var(--font-size-lg);font-weight:700;color:#fff}
+.sidebar__close{font-size:1.5rem;color:#fff;background:none;border:none;cursor:pointer;
+  display:flex;align-items:center;justify-content:center;width:36px;height:36px;
+  border-radius:50%;transition:background var(--transition-fast)}
+.sidebar__close:hover{background:rgba(255,255,255,.2)}
+.sidebar__nav{flex:1;padding:var(--spacing-md) 0}
+.sidebar__nav-list{display:flex;flex-direction:column}
+.sidebar__nav-item a{display:flex;align-items:center;gap:var(--spacing-md);
+  padding:var(--spacing-md) var(--spacing-lg);font-size:var(--font-size-base);
+  font-weight:600;color:var(--color-gray-800);text-decoration:none;
+  transition:all var(--transition-fast);border-left:3px solid transparent}
+.sidebar__nav-item a:hover,.sidebar__nav-item a.active{background:var(--color-primary-ultralight);
+  color:var(--color-primary);border-left-color:var(--color-primary)}
+.sidebar__nav-item a .nav-icon{font-size:1.25rem}
+.sidebar__contacts{padding:var(--spacing-lg);background:var(--color-gray-100);
+  border-top:1px solid var(--color-gray-200)}
+.sidebar__contacts-title{font-size:var(--font-size-sm);font-weight:700;color:var(--color-gray-600);
+  text-transform:uppercase;letter-spacing:.05em;margin-bottom:var(--spacing-md)}
+.sidebar__contact-link{display:flex;align-items:center;gap:var(--spacing-sm);
+  font-size:var(--font-size-base);color:var(--color-gray-800);text-decoration:none;
+  padding:var(--spacing-sm) 0;font-weight:600}
+.sidebar__contact-link:hover{color:var(--color-primary)}
+.sidebar__pricelist-btn{margin:var(--spacing-md) var(--spacing-lg) var(--spacing-lg)}

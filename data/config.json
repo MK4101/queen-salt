@@ -1,0 +1,33 @@
+{
+  "site": {
+    "name": "Королевская соль",
+    "tagline": "Оптовая продажа таблетированной соли для систем водоподготовки",
+    "url": "https://mk4101.github.io/saltshop/",
+    "email": "info@saltopt.ru",
+    "managerEmail": "manager@saltopt.ru",
+    "phone": "+7 (800) 123-45-67",
+    "phoneRaw": "+78001234567",
+    "address": "Подольск, Московская обл., 142153",
+    "workingHours": "Пн-Пт: 9:00 - 18:00",
+    "pricelistFile": "assets/files/pricelist.pdf"
+  },
+  "manufacturer": {
+    "name": "Завод-изготовитель «СольПром»",
+    "url": "https://manufacturer-site.ru",
+    "description": "Официальный сайт завода-изготовителя"
+  },
+  "marketplace": {
+    "ozon": "https://www.ozon.ru/seller/art-lite",
+    "wildberries": "https://www.wildberries.ru/seller/your-shop"
+  },
+  "map": {
+    "lat": 55.336677,
+    "lng": 37.597621,
+    "zoom": 16
+  },
+  "seo": {
+    "defaultTitle": "Королевская соль — оптовая продажа таблетированной соли",
+    "defaultDescription": "Оптовая продажа таблетированной соли для систем водоподготовки. Доставка по России.",
+    "keywords": "таблетированная соль оптом, соль для водоподготовки, соль для умягчения воды"
+  }
+}

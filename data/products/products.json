@@ -1,0 +1,221 @@
+{
+  "products": [
+    {
+      "id": "2634289859",
+      "categoryId": "evaporated",
+      "name": "Соль таблетированная 10кг , для водоподготовки и умягчения воды",
+      "slug": "sol-tabletirovannaya-10kg-dlya-vodopodgotovki-i-umyagcheniya-vody-2634289859",
+      "shortDescription": "Высокочистая выварочная соль в таблетках для ионообменных фильтров",
+      "fullDescription": "Таблетированная выварочная соль «Экстра» предназначена для регенерации ионообменных смол в фильтрах-умягчителях воды. Обеспечивает максимальную эффективность регенерации благодаря высокому содержанию хлорида натрия (не менее 99,7%). Медленно растворяется, не образует осадка и накипи.",
+      "images": [
+        "assets/images/products/sol-tabletirovannaya-10kg-dlya-vodopodgotovki-i-umyagcheniya-vody-2634289859/image_1.jpg",
+        "assets/images/products/sol-tabletirovannaya-10kg-dlya-vodopodgotovki-i-umyagcheniya-vody-2634289859/image_2.jpg",
+        "assets/images/products/sol-tabletirovannaya-10kg-dlya-vodopodgotovki-i-umyagcheniya-vody-2634289859/image_3.jpg",
+		"assets/images/products/sol-tabletirovannaya-10kg-dlya-vodopodgotovki-i-umyagcheniya-vody-2634289859/image_4.jpg"
+      ],
+      "specs": [
+        { "name": "Тип соли",           "value": "Выварочная (NaCl)" },
+        { "name": "Содержание NaCl",    "value": "не менее 99,7%" },
+        { "name": "Форма выпуска",      "value": "Таблетки ⌀ 25×14 мм" },
+        { "name": "Фасовка",            "value": "Мешки по 25 кг" },
+        { "name": "Минимальная партия", "value": "1 паллета (40 мешков)" },
+        { "name": "Вес паллеты",        "value": "1000 кг" },
+        { "name": "ГОСТ",               "value": "ГОСТ Р 51574-2000" }
+      ],
+      "price": 1850,
+      "priceUnit": "руб./мешок 25кг",
+      "priceOnRequest": false,
+      "inStock": true,
+      "stockText": "",
+      "badge": "Хит продаж"
+    },
+    {
+      "id": "2838449915",
+      "categoryId": "Тульская соль",
+      "name": "Соль таблетированная 20 кг для водоподготовки и умягчения воды",
+      "slug": "sol-tabletirovannaya-20-kg-dlya-vodopodgotovki-i-umyagcheniya-vody-2838449915t",
+      "shortDescription": "Универсальная выварочная соль для бытовых и промышленных фильтров",
+      "fullDescription": "Таблетированная выварочная соль «Стандарт» — оптимальное соотношение цены и качества для систем умягчения воды. Содержание NaCl не менее 99,5%. Производится по ГОСТ Р 51574-2000.",
+      "images": [
+        "assets/images/products/sol-tabletirovannaya-20-kg-dlya-vodopodgotovki-i-umyagcheniya-vody-2838449915/image_1.jpg",
+        "assets/images/products/sol-tabletirovannaya-20-kg-dlya-vodopodgotovki-i-umyagcheniya-vody-2838449915/image_2.jpg",
+		"assets/images/products/sol-tabletirovannaya-20-kg-dlya-vodopodgotovki-i-umyagcheniya-vody-2838449915/image_3.jpg",
+		"assets/images/products/sol-tabletirovannaya-20-kg-dlya-vodopodgotovki-i-umyagcheniya-vody-2838449915/image_4.jpg",
+		"assets/images/products/sol-tabletirovannaya-20-kg-dlya-vodopodgotovki-i-umyagcheniya-vody-2838449915/image_5.jpg",
+		"assets/images/products/sol-tabletirovannaya-20-kg-dlya-vodopodgotovki-i-umyagcheniya-vody-2838449915/image_6.jpg",
+		"assets/images/products/sol-tabletirovannaya-20-kg-dlya-vodopodgotovki-i-umyagcheniya-vody-2838449915/image_7.jpg"
+      ],
+      "specs": [
+        { "name": "Тип соли",           "value": "Выварочная (NaCl)" },
+        { "name": "Содержание NaCl",    "value": "не менее 99,5%" },
+        { "name": "Форма выпуска",      "value": "Таблетки ⌀ 25×14 мм" },
+        { "name": "Фасовка",            "value": "Мешки по 25 кг" },
+        { "name": "Минимальная партия", "value": "1 паллета (40 мешков)" },
+        { "name": "Вес паллеты",        "value": "1000 кг" },
+        { "name": "ГОСТ",               "value": "ГОСТ Р 51574-2000" }
+      ],
+      "price": 0,
+      "priceUnit": "руб./мешок 25кг",
+      "priceOnRequest": true,
+      "inStock": true,
+      "stockText": "",
+      "badge": ""
+    },
+    {
+      "id": "1778348256",
+      "categoryId": "stone",
+      "name": "Соль таблетированная 25 кг для водоподготовки и умягчения воды ",
+      "slug": "sol-tabletirovannaya-25-kg-dlya-vodopodgotovki-i-umyagcheniya-vody-1778348256",
+      "shortDescription": "Каменная соль в таблетках для промышленных систем водоподготовки",
+      "fullDescription": "Таблетированная каменная соль «Универсал» добывается из природных месторождений и подвергается специальной очистке. Идеально подходит для промышленных систем водоподготовки большой производительности.",
+      "images": [
+        "assets/images/products/sol-tabletirovannaya-25-kg-dlya-vodopodgotovki-i-umyagcheniya-vody-1778348256/image_1.jpg",
+		"assets/images/products/sol-tabletirovannaya-25-kg-dlya-vodopodgotovki-i-umyagcheniya-vody-1778348256/image_2.jpg",
+		"assets/images/products/sol-tabletirovannaya-25-kg-dlya-vodopodgotovki-i-umyagcheniya-vody-1778348256/image_3.jpg",
+		"assets/images/products/sol-tabletirovannaya-25-kg-dlya-vodopodgotovki-i-umyagcheniya-vody-1778348256/image_4.jpg",
+		"assets/images/products/sol-tabletirovannaya-25-kg-dlya-vodopodgotovki-i-umyagcheniya-vody-1778348256/image_5.jpg"
+      ],
+      "specs": [
+        { "name": "Тип соли",           "value": "Каменная (NaCl)" },
+        { "name": "Содержание NaCl",    "value": "не менее 98,5%" },
+        { "name": "Форма выпуска",      "value": "Таблетки ⌀ 25×14 мм" },
+        { "name": "Фасовка",            "value": "Мешки по 25 кг / биг-бэги 1000 кг" },
+        { "name": "Минимальная партия", "value": "1 паллета (40 мешков)" },
+        { "name": "Вес паллеты",        "value": "1000 кг" },
+        { "name": "ГОСТ",               "value": "ГОСТ Р 51574-2000" }
+      ],
+      "price": 1650,
+      "priceUnit": "руб./мешок 25кг",
+      "priceOnRequest": false,
+      "inStock": true,
+      "stockText": "",
+      "badge": "Новинка"
+    },
+    {
+      "id": "2615852439",
+      "categoryId": "premium",
+      "name": "Соль таблетированная 25 кг для водоподготовки и умягчения воды",
+      "slug": "sol-tabletirovannaya-25-kg-dlya-vodopodgotovki-i-umyagcheniya-vody-2615852439",
+      "shortDescription": "Соль премиум класса с содержанием NaCl 99,9% для высокоточных систем",
+      "fullDescription": "Таблетированная соль Premium Pure — высшая степень очистки для требовательных промышленных систем водоподготовки. Содержание NaCl 99,9%. Рекомендована для фармацевтической и пищевой промышленности.",
+      "images": [
+        "assets/images/products/sol-tabletirovannaya-25-kg-dlya-vodopodgotovki-i-umyagcheniya-vody-2615852439/image_1.jpg",
+		"assets/images/products/sol-tabletirovannaya-25-kg-dlya-vodopodgotovki-i-umyagcheniya-vody-2615852439/image_1.jpg",
+		"assets/images/products/sol-tabletirovannaya-25-kg-dlya-vodopodgotovki-i-umyagcheniya-vody-2615852439/image_1.jpg",
+		"assets/images/products/sol-tabletirovannaya-25-kg-dlya-vodopodgotovki-i-umyagcheniya-vody-2615852439/image_1.jpg",
+		"assets/images/products/sol-tabletirovannaya-25-kg-dlya-vodopodgotovki-i-umyagcheniya-vody-2615852439/image_1.jpg"
+      ],
+      "specs": [
+        { "name": "Тип соли",           "value": "Вакуумная (NaCl)" },
+        { "name": "Содержание NaCl",    "value": "не менее 99,9%" },
+        { "name": "Форма выпуска",      "value": "Таблетки ⌀ 25×14 мм" },
+        { "name": "Фасовка",            "value": "Мешки по 25 кг" },
+        { "name": "Минимальная партия", "value": "½ паллеты (20 мешков)" },
+        { "name": "Вес паллеты",        "value": "1000 кг" },
+        { "name": "ГОСТ",               "value": "ГОСТ Р 51574-2000" }
+      ],
+      "price": 0,
+      "priceUnit": "руб./мешок 25кг",
+      "priceOnRequest": true,
+      "inStock": false,
+      "stockText": "Уточняйте у менеджера",
+      "badge": "Премиум"
+    },
+	    {
+      "id": "3548256136",
+      "categoryId": "premium",
+      "name": "Соль таблетированная для фильтров, систем водоподготовки, посудомоечных машин, бассейнов 10кг ",
+      "slug": "sol-tabletirovannaya-dlya-filtrov-sistem-vodopodgotovki-posudomoechnyh-mashin-basseynov-10kg-3548256136",
+      "shortDescription": "Соль премиум класса с содержанием NaCl 99,9% для высокоточных систем",
+      "fullDescription": "Таблетированная соль Premium Pure — высшая степень очистки для требовательных промышленных систем водоподготовки. Содержание NaCl 99,9%. Рекомендована для фармацевтической и пищевой промышленности.",
+      "images": [
+        "assets/images/products/sol-tabletirovannaya-dlya-filtrov-sistem-vodopodgotovki-posudomoechnyh-mashin-basseynov-10kg-3548256136/image_1.jpg",
+		"assets/images/products/sol-tabletirovannaya-dlya-filtrov-sistem-vodopodgotovki-posudomoechnyh-mashin-basseynov-10kg-3548256136/image_2.jpg",
+		"assets/images/products/sol-tabletirovannaya-dlya-filtrov-sistem-vodopodgotovki-posudomoechnyh-mashin-basseynov-10kg-3548256136/image_3.jpg",
+		"assets/images/products/sol-tabletirovannaya-dlya-filtrov-sistem-vodopodgotovki-posudomoechnyh-mashin-basseynov-10kg-3548256136/image_4.jpg",
+		"assets/images/products/sol-tabletirovannaya-dlya-filtrov-sistem-vodopodgotovki-posudomoechnyh-mashin-basseynov-10kg-3548256136/image_5.jpg",
+		"assets/images/products/sol-tabletirovannaya-dlya-filtrov-sistem-vodopodgotovki-posudomoechnyh-mashin-basseynov-10kg-3548256136/image_6.jpg",
+		"assets/images/products/sol-tabletirovannaya-dlya-filtrov-sistem-vodopodgotovki-posudomoechnyh-mashin-basseynov-10kg-3548256136/image_7.jpg",
+		"assets/images/products/sol-tabletirovannaya-dlya-filtrov-sistem-vodopodgotovki-posudomoechnyh-mashin-basseynov-10kg-3548256136/image_8.jpg"
+      ],
+      "specs": [
+        { "name": "Тип соли",           "value": "Вакуумная (NaCl)" },
+        { "name": "Содержание NaCl",    "value": "не менее 99,9%" },
+        { "name": "Форма выпуска",      "value": "Таблетки ⌀ 25×14 мм" },
+        { "name": "Фасовка",            "value": "Мешки по 25 кг" },
+        { "name": "Минимальная партия", "value": "½ паллеты (20 мешков)" },
+        { "name": "Вес паллеты",        "value": "1000 кг" },
+        { "name": "ГОСТ",               "value": "ГОСТ Р 51574-2000" }
+      ],
+      "price": 0,
+      "priceUnit": "руб./мешок 25кг",
+      "priceOnRequest": true,
+      "inStock": false,
+      "stockText": "Уточняйте у менеджера",
+      "badge": "Премиум"
+    },
+	    {
+      "id": "4208443360",
+      "categoryId": "Тульская соль",
+      "name": "Соль таблетированная для водоподготовки и умягчения воды 10.4 кг ",
+      "slug": "sol-tabletirovannaya-dlya-vodopodgotovki-i-umyagcheniya-vody-10-4-kg-4208443360",
+      "shortDescription": "Соль премиум класса с содержанием NaCl 99,9% для высокоточных систем",
+      "fullDescription": "Таблетированная соль Premium Pure — высшая степень очистки для требовательных промышленных систем водоподготовки. Содержание NaCl 99,9%. Рекомендована для фармацевтической и пищевой промышленности.",
+      "images": [
+        "assets/images/products/sol-tabletirovannaya-dlya-vodopodgotovki-i-umyagcheniya-vody-10-4-kg-4208443360/image_1.jpg",
+		"assets/images/products/sol-tabletirovannaya-dlya-vodopodgotovki-i-umyagcheniya-vody-10-4-kg-4208443360/image_2.jpg",
+		"assets/images/products/sol-tabletirovannaya-dlya-vodopodgotovki-i-umyagcheniya-vody-10-4-kg-4208443360/image_3.jpg",
+		"assets/images/products/sol-tabletirovannaya-dlya-vodopodgotovki-i-umyagcheniya-vody-10-4-kg-4208443360/image_4.jpg",
+		"assets/images/products/sol-tabletirovannaya-dlya-vodopodgotovki-i-umyagcheniya-vody-10-4-kg-4208443360/image_5.jpg"
+      ],
+      "specs": [
+        { "name": "Тип соли",           "value": "Вакуумная (NaCl)" },
+        { "name": "Содержание NaCl",    "value": "не менее 99,9%" },
+        { "name": "Форма выпуска",      "value": "Таблетки ⌀ 25×14 мм" },
+        { "name": "Фасовка",            "value": "Мешки по 25 кг" },
+        { "name": "Минимальная партия", "value": "½ паллеты (20 мешков)" },
+        { "name": "Вес паллеты",        "value": "1000 кг" },
+        { "name": "ГОСТ",               "value": "ГОСТ Р 51574-2000" }
+      ],
+      "price": 0,
+      "priceUnit": "руб./мешок 25кг",
+      "priceOnRequest": true,
+      "inStock": false,
+      "stockText": "Уточняйте у менеджера",
+      "badge": "Премиум"
+    },
+	    {
+      "id": "2741633558",
+      "categoryId": "premium",
+      "name": "Соль таблетированная для водоподготовки и умягчения воды 25 кг ",
+      "slug": "sol-tabletirovannaya-dlya-vodopodgotovki-i-umyagcheniya-vody-25-kg-2741633558",
+      "shortDescription": "Соль премиум класса с содержанием NaCl 99,9% для высокоточных систем",
+      "fullDescription": "Таблетированная соль Premium Pure — высшая степень очистки для требовательных промышленных систем водоподготовки. Содержание NaCl 99,9%. Рекомендована для фармацевтической и пищевой промышленности.",
+      "images": [
+        "assets/images/products/sol-tabletirovannaya-dlya-vodopodgotovki-i-umyagcheniya-vody-25-kg-2741633558/image_1.jpg",
+		"assets/images/products/sol-tabletirovannaya-dlya-vodopodgotovki-i-umyagcheniya-vody-25-kg-2741633558/image_2.jpg",
+		"assets/images/products/sol-tabletirovannaya-dlya-vodopodgotovki-i-umyagcheniya-vody-25-kg-2741633558/image_3.jpg",
+		"assets/images/products/sol-tabletirovannaya-dlya-vodopodgotovki-i-umyagcheniya-vody-25-kg-2741633558/image_4.jpg",
+		"assets/images/products/sol-tabletirovannaya-dlya-vodopodgotovki-i-umyagcheniya-vody-25-kg-2741633558/image_5.jpg",
+		"assets/images/products/sol-tabletirovannaya-dlya-vodopodgotovki-i-umyagcheniya-vody-25-kg-2741633558/image_6.jpg",
+		"assets/images/products/sol-tabletirovannaya-dlya-vodopodgotovki-i-umyagcheniya-vody-25-kg-2741633558/image_7.jpg"
+      ],
+      "specs": [
+        { "name": "Тип соли",           "value": "Вакуумная (NaCl)" },
+        { "name": "Содержание NaCl",    "value": "не менее 99,9%" },
+        { "name": "Форма выпуска",      "value": "Таблетки ⌀ 25×14 мм" },
+        { "name": "Фасовка",            "value": "Мешки по 25 кг" },
+        { "name": "Минимальная партия", "value": "½ паллеты (20 мешков)" },
+        { "name": "Вес паллеты",        "value": "1000 кг" },
+        { "name": "ГОСТ",               "value": "ГОСТ Р 51574-2000" }
+      ],
+      "price": 0,
+      "priceUnit": "руб./мешок 25кг",
+      "priceOnRequest": true,
+      "inStock": false,
+      "stockText": "Уточняйте у менеджера",
+      "badge": "Премиум"
+    }
+
+  ]
+}

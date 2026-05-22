@@ -1,0 +1,28 @@
+{
+  "certificates": [
+    {
+      "id": "cert-001",
+      "title": "Сертификат соответствия ГОСТ Р 51574-2000",
+      "description": "Соль пищевая поваренная. Технические условия. Действителен до 31.12.2025",
+      "file": "assets/images/certificates/cert-001.jpg",
+      "type": "image",
+      "date": "01.01.2023"
+    },
+    {
+      "id": "cert-002",
+      "title": "Санитарно-эпидемиологическое заключение",
+      "description": "Заключение о соответствии продукции санитарным нормам и правилам",
+      "file": "assets/images/certificates/cert-002.jpg",
+      "type": "image",
+      "date": "15.03.2023"
+    },
+    {
+      "id": "cert-003",
+      "title": "Декларация соответствия ТР ТС 021/2011",
+      "description": "О безопасности пищевой продукции. Таможенный союз",
+      "file": "assets/files/declaration-tr-ts.pdf",
+      "type": "pdf",
+      "date": "20.06.2023"
+    }
+  ]
+}

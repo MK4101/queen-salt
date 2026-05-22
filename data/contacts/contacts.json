@@ -1,0 +1,39 @@
+{
+  "contacts": {
+    "company":        "ООО «Королевская соль»",
+    "inn":            "7712345678",
+    "ogrn":           "1027700123456",
+    "legalAddress":   "Подольск, Московская обл., 142153",
+    "actualAddress":  "Подольск, Московская обл., 142153",
+    "phone":          "+7 (800) 123-45-67",
+    "phoneRaw":       "+78001234567",
+    "phoneMobile":    "+7 (916) 123-45-67",
+    "phoneMobileRaw": "+79161234567",
+    "email":          "info@saltopt.ru",
+    "managerEmail":   "manager@saltopt.ru",
+    "workingHours":   "Пн-Пт: 9:00–18:00, Сб: 10:00–15:00",
+    "messengers": {
+      "telegram": {
+        "username": "saltopt_manager",
+        "url":      "https://t.me/saltopt_manager",
+        "label":    "Telegram"
+      },
+      "whatsapp": {
+        "phone": "79161234567",
+        "url":   "https://wa.me/79161234567",
+        "label": "WhatsApp"
+      },
+      "max": {
+        "phone": "79161234567",
+        "url":   "https://max.ru/join/saltopt",
+        "label": "MAX"
+      }
+    },
+    "map": {
+      "lat":        55.336677,
+      "lng":        37.597621,
+      "zoom":       16,
+      "yandexLink": "https://yandex.ru/maps/-/CPwzVDlJ"
+    }
+  }
+}

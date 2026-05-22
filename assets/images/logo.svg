@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48"
+     width="48" height="48" role="img" aria-label="Логотип СольОпт">
+  <path d="M24 4 C24 4, 8 20, 8 30 C8 39.9 15.2 46 24 46
+           C32.8 46 40 39.9 40 30 C40 20 24 4 24 4Z" fill="#1a7abf"/>
+  <ellipse cx="24" cy="30" rx="8" ry="4.5" fill="white" opacity="0.95"/>
+  <text x="50%" y="32" dominant-baseline="middle" text-anchor="middle"
+        font-family="Arial,sans-serif" font-size="7" font-weight="bold"
+        fill="#1a7abf">КС</text>
+</svg>

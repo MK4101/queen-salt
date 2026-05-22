@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Каталог таблетированной соли оптом: выварочная, каменная, премиум. Фильтры, цены, наличие. Доставка по России.">
+  <meta name="keywords" content="каталог таблетированной соли, купить соль оптом, соль для умягчителей воды цена">
+  <meta name="robots" content="index, follow">
+  <title>Каталог таблетированной соли оптом — Королевская соль</title>
+  <link rel="canonical" href="https://mk4101.github.io/saltshop/">
+  <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
+  <link rel="stylesheet" href="css/main.css">
+  <link rel="stylesheet" href="css/header.css">
+  <link rel="stylesheet" href="css/footer.css">
+  <link rel="stylesheet" href="css/sidebar.css">
+  <link rel="stylesheet" href="css/catalog.css">
+  <link rel="stylesheet" href="css/modal.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <div id="cookie-banner" class="cookie-banner" style="display:none;">
+    <div class="cookie-banner__content">
+      <p>Мы используем файлы cookie. Продолжая использование, вы соглашаетесь с нашей
+         <a href="#" class="cookie-banner__link">политикой конфиденциальности</a>.</p>
+      <button id="cookie-accept" class="btn btn--primary btn--sm">Принять</button>
+    </div>
+  </div>
+  <header id="site-header"></header>
+  <nav id="site-sidebar" class="sidebar" aria-label="Боковое меню"></nav>
+  <div id="sidebar-overlay" class="sidebar__overlay"></div>
+  <main class="main-content">
+    <section class="page-hero page-hero--sm">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Хлебные крошки">
+          <ol class="breadcrumb__list">
+            <li class="breadcrumb__item"><a href="index.html">Главная</a></li>
+            <li class="breadcrumb__item breadcrumb__item--active">Каталог</li>
+          </ol>
+        </nav>
+        <h1 class="page-hero__title">Каталог таблетированной соли</h1>
+        <p class="page-hero__subtitle">Оптовые поставки от 1 паллеты · Доставка по России</p>
+      </div>
+    </section>
+    <section class="section catalog-section">
+      <div class="container">
+        <div class="catalog-layout">
+          <aside class="catalog-filters" id="catalog-filters" aria-label="Фильтры товаров">
+            <div class="catalog-filters__mobile-header">
+              <span style="font-weight:700;font-size:1.1rem;">Фильтры</span>
+              <button class="catalog-filters__mobile-close" id="mobile-filter-close" aria-label="Закрыть">✕</button>
+            </div>
+            <div class="catalog-filters__header">
+              <h2 class="catalog-filters__title">Фильтры</h2>
+              <button class="catalog-filters__reset" id="filters-reset">Сбросить</button>
+            </div>
+            <div class="filter-group">
+              <h3 class="filter-group__title">Категория</h3>
+              <div class="filter-group__options" id="category-filters"></div>
+            </div>
+            <div class="filter-group">
+              <h3 class="filter-group__title">Наличие</h3>
+              <div class="filter-group__options">
+                <label class="filter-checkbox">
+                  <input type="checkbox" id="filter-in-stock" value="inStock">
+                  <span class="filter-checkbox__mark"></span>
+                  <span>Есть в наличии</span>
+                </label>
+              </div>
+            </div>
+            <div class="filter-group">
+              <h3 class="filter-group__title">Цена за мешок 25 кг</h3>
+              <div class="price-filter">
+                <div class="price-filter__inputs">
+                  <input type="number" id="price-min" class="price-filter__input" placeholder="от" min="0">
+                  <span class="price-filter__separator">—</span>
+                  <input type="number" id="price-max" class="price-filter__input" placeholder="до" min="0">
+                </div>
+                <span class="price-filter__unit">руб.</span>
+              </div>
+            </div>
+            <button class="btn btn--primary btn--full" id="filter-apply-mobile" style="display:none;margin-top:1rem;">Применить фильтры</button>
+          </aside>
+          <div class="catalog-mobile-controls">
+            <button class="btn btn--outline btn--sm" id="mobile-filter-btn">🔽 Фильтры</button>
+            <div class="catalog-sort">
+              <label for="sort-select" class="sr-only">Сортировка</label>
+              <select id="sort-select" class="sort-select" aria-label="Сортировка">
+                <option value="default">По умолчанию</option>
+                <option value="price-asc">Цена ↑</option>
+                <option value="price-desc">Цена ↓</option>
+                <option value="name-asc">По названию А-Я</option>
+              </select>
+            </div>
+          </div>
+          <div class="catalog-content">
+            <div class="catalog-toolbar">
+              <p class="catalog-count" id="catalog-count">Загрузка товаров...</p>
+              <div class="catalog-sort catalog-sort--desktop">
+                <label for="sort-select-desktop" class="catalog-sort__label">Сортировать:</label>
+                <select id="sort-select-desktop" class="sort-select" aria-label="Сортировка">
+                  <option value="default">По умолчанию</option>
+                  <option value="price-asc">Цена: по возрастанию</option>
+                  <option value="price-desc">Цена: по убыванию</option>
+                  <option value="name-asc">По названию А-Я</option>
+                </select>
+              </div>
+            </div>
+            <div class="products-grid" id="products-grid"></div>
+            <div id="no-products" class="no-products" style="display:none;">
+              <div class="no-products__icon">🔍</div>
+              <h3>Товары не найдены</h3>
+              <p>Попробуйте изменить параметры фильтра</p>
+              <button class="btn btn--outline" id="no-products-reset">Сбросить фильтры</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer id="site-footer"></footer>
+  <div id="product-modal" class="modal" role="dialog" aria-modal="true"
+       aria-labelledby="modal-product-name" style="display:none;">
+    <div class="modal__overlay"></div>
+    <div class="modal__container modal__container--product">
+      <button class="modal__close" aria-label="Закрыть">&times;</button>
+      <div id="modal-product-content" class="modal__product-content"></div>
+    </div>
+  </div>
+  <div id="pricelist-modal" class="modal" role="dialog" aria-modal="true" style="display:none;">
+    <div class="modal__overlay"></div>
+    <div class="modal__container">
+      <button class="modal__close" aria-label="Закрыть">&times;</button>
+      <div class="modal__body">
+        <h2 class="modal__title">Получить прайс-лист</h2>
+        <p class="modal__subtitle">Введите контактные данные для скачивания</p>
+        <form id="pricelist-form" class="pricelist-form" novalidate>
+          <div class="form-group">
+            <label for="pricelist-phone" class="form-label">Телефон <span class="required">*</span></label>
+            <input type="tel" id="pricelist-phone" name="phone" class="form-input"
+                   placeholder="+7 (___) ___-__-__" required autocomplete="tel">
+            <span class="form-error" id="phone-error"></span>
+          </div>
+          <div class="form-group">
+            <label for="pricelist-email" class="form-label">Email <span class="required">*</span></label>
+            <input type="email" id="pricelist-email" name="email" class="form-input"
+                   placeholder="example@mail.ru" required autocomplete="email">
+            <span class="form-error" id="email-error"></span>
+          </div>
+          <div class="form-group">
+            <label for="pricelist-name" class="form-label">Ваше имя</label>
+            <input type="text" id="pricelist-name" name="name" class="form-input"
+                   placeholder="Иванов Иван" autocomplete="name">
+          </div>
+          <div class="form-group">
+            <label for="pricelist-company" class="form-label">Компания</label>
+            <input type="text" id="pricelist-company" name="company" class="form-input"
+                   placeholder="ООО «Название»" autocomplete="organization">
+          </div>
+          <button type="submit" class="btn btn--primary btn--full">Получить прайс-лист</button>
+          <p class="form-privacy">Нажимая кнопку, вы соглашаетесь с
+            <a href="#">политикой конфиденциальности</a></p>
+        </form>
+        <div id="pricelist-success" class="pricelist-success" style="display:none;">
+          <div class="pricelist-success__icon">✅</div>
+          <h3 class="pricelist-success__title">Спасибо!</h3>
+          <p class="pricelist-success__text">Скачайте прайс-лист по кнопке ниже.</p>
+          <a id="pricelist-download-btn" href="#" class="btn btn--primary btn--full" download>
+            📥 Скачать прайс-лист (PDF)</a>
+        </div>
+      </div>
+    </div>
+  </div>
+  <script src="js/cookies.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/header.js"></script>
+  <script src="js/footer.js"></script>
+  <script src="js/sidebar.js"></script>
+  <script src="js/modal.js"></script>
+  <script src="js/pricelist.js"></script>
+  <script src="js/catalog.js"></script>
+  <script>document.addEventListener('DOMContentLoaded', () => App.init('catalog'));</script>
+</body>
+</html>

@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Контакты Королевская соль: телефон, email, адрес в Москве. Telegram, WhatsApp, Max. Оптовые поставки таблетированной соли.">
+  <meta name="keywords" content="контакты Королевская соль, оптовая соль Москва, поставщик таблетированной соли контакты">
+  <meta name="robots" content="index, follow">
+  <title>Контакты — Королевская соль</title>
+  <link rel="canonical" href="https://mk4101.github.io/saltshop/">
+  <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
+  <link rel="stylesheet" href="css/main.css">
+  <link rel="stylesheet" href="css/header.css">
+  <link rel="stylesheet" href="css/footer.css">
+  <link rel="stylesheet" href="css/sidebar.css">
+  <link rel="stylesheet" href="css/catalog.css">
+  <link rel="stylesheet" href="css/modal.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"LocalBusiness","name":"Королевская соль",
+    "telephone":"+78001234567","email":"info@saltopt.ru",
+    "address":{"@type":"PostalAddress","streetAddress":"Подольск, Московская обл., 142153",
+    "addressLocality":"Подольск","postalCode":"119019","addressCountry":"RU"},
+    "openingHours":"Mo-Fr 09:00-18:00"}
+  </script>
+</head>
+<body>
+  <div id="cookie-banner" class="cookie-banner" style="display:none;">
+    <div class="cookie-banner__content">
+      <p>Мы используем файлы cookie. Продолжая использование, вы соглашаетесь с нашей
+         <a href="#" class="cookie-banner__link">политикой конфиденциальности</a>.</p>
+      <button id="cookie-accept" class="btn btn--primary btn--sm">Принять</button>
+    </div>
+  </div>
+  <header id="site-header"></header>
+  <nav id="site-sidebar" class="sidebar" aria-label="Боковое меню"></nav>
+  <div id="sidebar-overlay" class="sidebar__overlay"></div>
+  <main class="main-content">
+    <section class="page-hero page-hero--sm">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Хлебные крошки">
+          <ol class="breadcrumb__list">
+            <li class="breadcrumb__item"><a href="index.html">Главная</a></li>
+            <li class="breadcrumb__item breadcrumb__item--active">Контакты</li>
+          </ol>
+        </nav>
+        <h1 class="page-hero__title">Контакты</h1>
+        <p class="page-hero__subtitle">Свяжитесь с нами удобным способом</p>
+      </div>
+    </section>
+    <section class="section contacts-section">
+      <div class="container">
+        <div class="contacts-layout">
+          <div class="contacts-info">
+            <div class="contact-block">
+              <h2 class="contact-block__title">Телефоны</h2>
+              <div class="contact-item" id="contact-phone-main"></div>
+              <div class="contact-item" id="contact-phone-mobile"></div>
+            </div>
+            <div class="contact-block">
+              <h2 class="contact-block__title">Электронная почта</h2>
+              <div class="contact-item" id="contact-email"></div>
+            </div>
+            <div class="contact-block">
+              <h2 class="contact-block__title">Мессенджеры</h2>
+              <div class="messengers-grid" id="messengers-grid"></div>
+            </div>
+            <div class="contact-block">
+              <h2 class="contact-block__title">Адрес офиса</h2>
+              <div class="contact-item" id="contact-address"></div>
+              <div class="contact-item" id="contact-hours"></div>
+            </div>
+            <div class="contact-block">
+              <h2 class="contact-block__title">Реквизиты</h2>
+              <div class="contact-requisites" id="contact-requisites"></div>
+            </div>
+            <div class="contact-block">
+              <h2 class="contact-block__title">Написать нам</h2>
+              <form id="contact-form" class="contact-form" novalidate>
+                <div class="form-group">
+                  <label for="cf-name" class="form-label">Имя <span class="required">*</span></label>
+                  <input type="text" id="cf-name" name="name" class="form-input" placeholder="Иванов Иван" required autocomplete="name">
+                </div>
+                <div class="form-group">
+                  <label for="cf-phone" class="form-label">Телефон <span class="required">*</span></label>
+                  <input type="tel" id="cf-phone" name="phone" class="form-input" placeholder="+7 (___) ___-__-__" required autocomplete="tel">
+                  <span class="form-error" id="cf-phone-error"></span>
+                </div>
+                <div class="form-group">
+                  <label for="cf-email" class="form-label">Email</label>
+                  <input type="email" id="cf-email" name="email" class="form-input" placeholder="example@mail.ru" autocomplete="email">
+                </div>
+                <div class="form-group">
+                  <label for="cf-message" class="form-label">Сообщение <span class="required">*</span></label>
+                  <textarea id="cf-message" name="message" class="form-textarea" rows="4" placeholder="Опишите ваш запрос..." required></textarea>
+                </div>
+                <button type="submit" class="btn btn--primary btn--full">Отправить сообщение</button>
+                <p class="form-privacy">Нажимая кнопку, вы соглашаетесь с <a href="#">политикой конфиденциальности</a></p>
+              </form>
+              <div id="contact-form-success" class="form-success" style="display:none;">
+                <div class="form-success__icon">✅</div>
+                <h3>Сообщение отправлено!</h3>
+                <p>Мы свяжемся с вами в ближайшее рабочее время.</p>
+              </div>
+            </div>
+          </div>
+          <div class="contacts-map-wrapper">
+            <h2 class="contacts-map-title">Мы на карте</h2>
+            <div class="contacts-map" id="contacts-map"></div>
+            <a href="#" id="map-directions-link" class="btn btn--outline btn--full contacts-map__link"
+               target="_blank" rel="noopener">🗺️ Открыть в Яндекс.Картах</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer id="site-footer"></footer>
+  <div id="pricelist-modal" class="modal" role="dialog" aria-modal="true" style="display:none;">
+    <div class="modal__overlay"></div>
+    <div class="modal__container">
+      <button class="modal__close" aria-label="Закрыть">&times;</button>
+      <div class="modal__body">
+        <h2 class="modal__title">Получить прайс-лист</h2>
+        <p class="modal__subtitle">Введите контактные данные для скачивания</p>
+        <form id="pricelist-form" class="pricelist-form" novalidate>
+          <div class="form-group">
+            <label for="pricelist-phone" class="form-label">Телефон <span class="required">*</span></label>
+            <input type="tel" id="pricelist-phone" name="phone" class="form-input"
+                   placeholder="+7 (___) ___-__-__" required autocomplete="tel">
+            <span class="form-error" id="phone-error"></span>
+          </div>
+          <div class="form-group">
+            <label for="pricelist-email" class="form-label">Email <span class="required">*</span></label>
+            <input type="email" id="pricelist-email" name="email" class="form-input"
+                   placeholder="example@mail.ru" required autocomplete="email">
+            <span class="form-error" id="email-error"></span>
+          </div>
+          <div class="form-group">
+            <label for="pricelist-name" class="form-label">Ваше имя</label>
+            <input type="text" id="pricelist-name" name="name" class="form-input"
+                   placeholder="Иванов Иван" autocomplete="name">
+          </div>
+          <div class="form-group">
+            <label for="pricelist-company" class="form-label">Компания</label>
+            <input type="text" id="pricelist-company" name="company" class="form-input"
+                   placeholder="ООО «Название»" autocomplete="organization">
+          </div>
+          <button type="submit" class="btn btn--primary btn--full">Получить прайс-лист</button>
+          <p class="form-privacy">Нажимая кнопку, вы соглашаетесь с
+            <a href="#">политикой конфиденциальности</a></p>
+        </form>
+        <div id="pricelist-success" class="pricelist-success" style="display:none;">
+          <div class="pricelist-success__icon">✅</div>
+          <h3 class="pricelist-success__title">Спасибо!</h3>
+          <p class="pricelist-success__text">Скачайте прайс-лист по кнопке ниже.</p>
+          <a id="pricelist-download-btn" href="#" class="btn btn--primary btn--full" download>
+            📥 Скачать прайс-лист (PDF)</a>
+        </div>
+      </div>
+    </div>
+  </div>
+  <script src="js/cookies.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/header.js"></script>
+  <script src="js/footer.js"></script>
+  <script src="js/sidebar.js"></script>
+  <script src="js/modal.js"></script>
+  <script src="js/pricelist.js"></script>
+  <script src="js/catalog.js"></script>
+  <script src="js/map.js"></script>
+  <script>document.addEventListener('DOMContentLoaded', () => App.init('contacts'));</script>
+</body>
+</html>

@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Сертификаты качества таблетированной соли. ГОСТ Р 51574-2000, санитарное заключение, декларация ТР ТС.">
+  <meta name="keywords" content="сертификаты соли, ГОСТ соль таблетированная, декларация соответствия соль">
+  <meta name="robots" content="index, follow">
+  <title>Сертификаты качества — СольОпт</title>
+  <link rel="canonical" href="https://your-username.github.io/salt-shop/certificates.html">
+  <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
+  <link rel="stylesheet" href="css/main.css">
+  <link rel="stylesheet" href="css/header.css">
+  <link rel="stylesheet" href="css/footer.css">
+  <link rel="stylesheet" href="css/sidebar.css">
+  <link rel="stylesheet" href="css/catalog.css">
+  <link rel="stylesheet" href="css/modal.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <div id="cookie-banner" class="cookie-banner" style="display:none;">
+    <div class="cookie-banner__content">
+      <p>Мы используем файлы cookie. Продолжая использование, вы соглашаетесь с нашей
+         <a href="#" class="cookie-banner__link">политикой конфиденциальности</a>.</p>
+      <button id="cookie-accept" class="btn btn--primary btn--sm">Принять</button>
+    </div>
+  </div>
+  <header id="site-header"></header>
+  <nav id="site-sidebar" class="sidebar" aria-label="Боковое меню"></nav>
+  <div id="sidebar-overlay" class="sidebar__overlay"></div>
+  <main class="main-content">
+    <section class="page-hero page-hero--sm">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Хлебные крошки">
+          <ol class="breadcrumb__list">
+            <li class="breadcrumb__item"><a href="index.html">Главная</a></li>
+            <li class="breadcrumb__item breadcrumb__item--active">Сертификаты</li>
+          </ol>
+        </nav>
+        <h1 class="page-hero__title">Сертификаты и документы</h1>
+        <p class="page-hero__subtitle">Вся документация о качестве и безопасности продукции</p>
+      </div>
+    </section>
+    <section class="section certificates-section">
+      <div class="container">
+        <div class="certificates-intro">
+          <p class="certificates-intro__text">Наша продукция соответствует требованиям российского и международного законодательства. Просмотрите или скачайте любой документ.</p>
+        </div>
+        <div class="certificates-grid" id="certificates-grid"></div>
+      </div>
+    </section>
+  </main>
+  <footer id="site-footer"></footer>
+  <div id="cert-modal" class="modal" role="dialog" aria-modal="true" style="display:none;">
+    <div class="modal__overlay"></div>
+    <div class="modal__container modal__container--cert">
+      <button class="modal__close" aria-label="Закрыть">&times;</button>
+      <div id="cert-modal-content" class="modal__cert-content"></div>
+    </div>
+  </div>
+  <div id="pricelist-modal" class="modal" role="dialog" aria-modal="true" style="display:none;">
+    <div class="modal__overlay"></div>
+    <div class="modal__container">
+      <button class="modal__close" aria-label="Закрыть">&times;</button>
+      <div class="modal__body">
+        <h2 class="modal__title">Получить прайс-лист</h2>
+        <p class="modal__subtitle">Введите контактные данные для скачивания</p>
+        <form id="pricelist-form" class="pricelist-form" novalidate>
+          <div class="form-group">
+            <label for="pricelist-phone" class="form-label">Телефон <span class="required">*</span></label>
+            <input type="tel" id="pricelist-phone" name="phone" class="form-input"
+                   placeholder="+7 (___) ___-__-__" required autocomplete="tel">
+            <span class="form-error" id="phone-error"></span>
+          </div>
+          <div class="form-group">
+            <label for="pricelist-email" class="form-label">Email <span class="required">*</span></label>
+            <input type="email" id="pricelist-email" name="email" class="form-input"
+                   placeholder="example@mail.ru" required autocomplete="email">
+            <span class="form-error" id="email-error"></span>
+          </div>
+          <div class="form-group">
+            <label for="pricelist-name" class="form-label">Ваше имя</label>
+            <input type="text" id="pricelist-name" name="name" class="form-input"
+                   placeholder="Иванов Иван" autocomplete="name">
+          </div>
+          <div class="form-group">
+            <label for="pricelist-company" class="form-label">Компания</label>
+            <input type="text" id="pricelist-company" name="company" class="form-input"
+                   placeholder="ООО «Название»" autocomplete="organization">
+          </div>
+          <button type="submit" class="btn btn--primary btn--full">Получить прайс-лист</button>
+          <p class="form-privacy">Нажимая кнопку, вы соглашаетесь с
+            <a href="#">политикой конфиденциальности</a></p>
+        </form>
+        <div id="pricelist-success" class="pricelist-success" style="display:none;">
+          <div class="pricelist-success__icon">✅</div>
+          <h3 class="pricelist-success__title">Спасибо!</h3>
+          <p class="pricelist-success__text">Скачайте прайс-лист по кнопке ниже.</p>
+          <a id="pricelist-download-btn" href="#" class="btn btn--primary btn--full" download>
+            📥 Скачать прайс-лист (PDF)</a>
+        </div>
+      </div>
+    </div>
+  </div>
+  <script src="js/cookies.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/header.js"></script>
+  <script src="js/footer.js"></script>
+  <script src="js/sidebar.js"></script>
+  <script src="js/modal.js"></script>
+  <script src="js/pricelist.js"></script>
+  <script src="js/catalog.js"></script>
+  <script>document.addEventListener('DOMContentLoaded', () => App.init('certificates'));</script>
+</body>
+</html>
